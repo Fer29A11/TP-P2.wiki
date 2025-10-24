@@ -25,3 +25,5 @@
 * El sistema debe ser fácilmente extensible para futuras funcionalidades (como monitoreo de progreso).
 
 * Debe incluir pruebas unitarias para los casos principales.
+
+## Entradas y salidas
