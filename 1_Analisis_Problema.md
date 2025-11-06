@@ -1,5 +1,5 @@
 ## Contexto
-Un gimasio neceseita un sistema para registro de usuarios, rutinas...
+Un gimnasio necesita un sistema para registro de usuarios, rutinas...
 
 ## Actores principales
 
@@ -8,5 +8,5 @@ Un gimasio neceseita un sistema para registro de usuarios, rutinas...
 * Usuario del gimnasio: Persona registrada que sigue una rutina personalizada.
 ## Objetivos del sistema
 
-* Regitro y consuta de usuarios, entrenadores y rutinas
+* Registro y consulta de usuarios, entrenadores y rutinas
 * Asignación personalizada de rutinas
